@@ -128,7 +128,7 @@ Open `gender_age_detection.ipynb` and run cells top to bottom. Each section is e
 
 ---
 
-## 🎛️ Modes
+## Modes
 
 | Mode | Description | How to set |
 |------|-------------|------------|
@@ -210,7 +210,7 @@ python train.py --mode utkface --data_dir data/UTKFace --epochs 15 --unfreeze
 
 ---
 
-## 🛠️ Troubleshooting
+## Troubleshooting
 
 | Error | Fix |
 |-------|-----|
